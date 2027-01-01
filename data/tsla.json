@@ -1,8 +1,8 @@
 {
     "schemaVersion":  1,
     "symbol":  "TSLA",
-    "generatedAt":  "2026-12-31T21:45:45Z",
-    "dataHash":  "fb1957779e2adc570fb01a81908ce24e4699a604c8192c6149bd01107ae25b07",
+    "generatedAt":  "2027-01-01T21:45:50Z",
+    "dataHash":  "fbea4dbbc2a9d790697f798b3b6279485161722d38f2038d874b0e28a9724449",
     "source":  "Yahoo Finance (chart v8)",
     "provider":  "Yahoo",
     "quote":  {
@@ -17,11 +17,11 @@
                     "date":  "2026-12-31",
                     "complete":  true,
                     "intradayExcluded":  false,
-                    "open":  387.36,
+                    "open":  387.48,
                     "high":  393.19,
                     "low":  383.6,
                     "close":  389.99,
-                    "volume":  23965886
+                    "volume":  24193400
                 },
     "trend":  {
                   "short":  "positive",
@@ -180,14 +180,14 @@
                                        "label":  "Historisk Target 1 før stop",
                                        "pass":  false,
                                        "hardFail":  false,
-                                       "detail":  "14 af 40 matches (35,0%). Stop først i 26. Krav: mindst 50%. Under 35% gør setup uinteressant."
+                                       "detail":  "15 af 40 matches (37,5%). Stop først i 25. Krav: mindst 50%. Under 35% gør setup uinteressant."
                                    },
                                    {
                                        "key":  "edge",
                                        "label":  "Lignende setups mod alle dage (10 dage)",
                                        "pass":  false,
                                        "hardFail":  false,
-                                       "detail":  "Median -1,30% mod -0,10% for alle dage. Krav: mindst lige så godt."
+                                       "detail":  "Median -0,62% mod -0,10% for alle dage. Krav: mindst lige så godt."
                                    },
                                    {
                                        "key":  "vol",
@@ -199,25 +199,25 @@
                                    {
                                        "key":  "event",
                                        "label":  "Ingen større event lige forude",
-                                       "pass":  false,
+                                       "pass":  true,
                                        "hardFail":  false,
-                                       "detail":  "Event risk Høj. Tesla Q4 2026 production og deliveries om 2 handelsdage (2027-01-05, estimat). Krav: event risk er ikke høj. Et event gør ikke setup uinteressant, men giver ekstra risiko."
+                                       "detail":  "Event risk Lav. Ingen Tesla-events inden for 15 handelsdage og ingen FOMC/CPI inden for 5 handelsdage. Krav: event risk er ikke høj. Et event gør ikke setup uinteressant, men giver ekstra risiko."
                                    }
                                ],
                   "eventRisk":  {
-                                    "status":  "red",
-                                    "label":  "Høj",
-                                    "note":  "Tesla Q4 2026 production og deliveries om 2 handelsdage (2027-01-05, estimat)."
+                                    "status":  "green",
+                                    "label":  "Lav",
+                                    "note":  "Ingen Tesla-events inden for 15 handelsdage og ingen FOMC/CPI inden for 5 handelsdage."
                                 },
                   "historicalTest":  {
                                          "matches":  40,
-                                         "target1First":  14,
+                                         "target1First":  15,
                                          "target2":  10,
-                                         "stopFirst":  26,
+                                         "stopFirst":  25,
                                          "neither":  0,
-                                         "target1Pct":  35,
-                                         "stopPct":  65,
-                                         "avgR":  -0.24,
+                                         "target1Pct":  37.5,
+                                         "stopPct":  62.5,
+                                         "avgR":  -0.19,
                                          "rule":  "Samme procentafstand til stop og targets lagt på hvert historisk match med entry på matchets lukkekurs. Ramt samme dag tæller som stop. Ingen af dem inden for 20 dage: lukket på dag 20."
                                      },
                   "invalidation":  [
@@ -286,7 +286,7 @@
                        "candidates":  1235,
                        "similarSetups":  40,
                        "minGapDays":  5,
-                       "medianDistance":  0.49,
+                       "medianDistance":  0.489,
                        "quality":  "tæt",
                        "qualityRule":  "Median afstand i z-enheder. Under 0,5: tæt. 0,5-0,8: moderat. Over 0,8: svag.",
                        "horizons":  [
@@ -295,8 +295,8 @@
                                             "matches":  {
                                                             "n":  40,
                                                             "pctPositive":  45,
-                                                            "median":  -0.73,
-                                                            "mean":  0.22,
+                                                            "median":  -0.71,
+                                                            "mean":  0.25,
                                                             "p25":  -2.53,
                                                             "p75":  2.12
                                                         },
@@ -309,17 +309,17 @@
                                                              "p75":  3.13
                                                          },
                                             "edgePositive":  -3.4,
-                                            "edgeMedian":  -0.58
+                                            "edgeMedian":  -0.56
                                         },
                                         {
                                             "days":  3,
                                             "matches":  {
                                                             "n":  40,
-                                                            "pctPositive":  47.5,
-                                                            "median":  -0.26,
-                                                            "mean":  0.21,
+                                                            "pctPositive":  50,
+                                                            "median":  -0.08,
+                                                            "mean":  0.35,
                                                             "p25":  -3.43,
-                                                            "p75":  3.28
+                                                            "p75":  3.3
                                                         },
                                             "baseline":  {
                                                              "n":  1235,
@@ -329,17 +329,17 @@
                                                              "p25":  -3.64,
                                                              "p75":  3.87
                                                          },
-                                            "edgePositive":  -1.4,
-                                            "edgeMedian":  -0.14
+                                            "edgePositive":  1.1,
+                                            "edgeMedian":  0.04
                                         },
                                         {
                                             "days":  5,
                                             "matches":  {
                                                             "n":  40,
-                                                            "pctPositive":  35,
-                                                            "median":  -2.65,
-                                                            "mean":  -0.21,
-                                                            "p25":  -4.71,
+                                                            "pctPositive":  37.5,
+                                                            "median":  -2.41,
+                                                            "mean":  0.17,
+                                                            "p25":  -4.49,
                                                             "p75":  2.76
                                                         },
                                             "baseline":  {
@@ -350,17 +350,17 @@
                                                              "p25":  -4.78,
                                                              "p75":  5.12
                                                          },
-                                            "edgePositive":  -13.1,
-                                            "edgeMedian":  -2.31
+                                            "edgePositive":  -10.6,
+                                            "edgeMedian":  -2.07
                                         },
                                         {
                                             "days":  10,
                                             "matches":  {
                                                             "n":  40,
-                                                            "pctPositive":  45,
-                                                            "median":  -1.3,
-                                                            "mean":  -0.52,
-                                                            "p25":  -4.75,
+                                                            "pctPositive":  47.5,
+                                                            "median":  -0.62,
+                                                            "mean":  -0.11,
+                                                            "p25":  -4.24,
                                                             "p75":  5.19
                                                         },
                                             "baseline":  {
@@ -371,17 +371,17 @@
                                                              "p25":  -7.13,
                                                              "p75":  7.12
                                                          },
-                                            "edgePositive":  -4.8,
-                                            "edgeMedian":  -1.2
+                                            "edgePositive":  -2.3,
+                                            "edgeMedian":  -0.52
                                         },
                                         {
                                             "days":  15,
                                             "matches":  {
                                                             "n":  40,
-                                                            "pctPositive":  52.5,
-                                                            "median":  0.58,
-                                                            "mean":  -1.49,
-                                                            "p25":  -8.24,
+                                                            "pctPositive":  55,
+                                                            "median":  0.71,
+                                                            "mean":  -0.72,
+                                                            "p25":  -6.66,
                                                             "p75":  6.91
                                                         },
                                             "baseline":  {
@@ -392,18 +392,18 @@
                                                              "p25":  -8.25,
                                                              "p75":  8.67
                                                          },
-                                            "edgePositive":  3,
-                                            "edgeMedian":  0.76
+                                            "edgePositive":  5.5,
+                                            "edgeMedian":  0.89
                                         },
                                         {
                                             "days":  20,
                                             "matches":  {
                                                             "n":  40,
                                                             "pctPositive":  40,
-                                                            "median":  -3.5,
-                                                            "mean":  -3.06,
-                                                            "p25":  -11.29,
-                                                            "p75":  4.79
+                                                            "median":  -2.89,
+                                                            "mean":  -2.35,
+                                                            "p25":  -9.03,
+                                                            "p75":  4.9
                                                         },
                                             "baseline":  {
                                                              "n":  1235,
@@ -414,27 +414,27 @@
                                                              "p75":  9.57
                                                          },
                                             "edgePositive":  -8.7,
-                                            "edgeMedian":  -2.84
+                                            "edgeMedian":  -2.23
                                         }
                                     ],
                        "excursions":  [
                                           {
                                               "days":  5,
                                               "maxUpMedian":  3.16,
-                                              "maxDownMedian":  -5.37,
-                                              "maxDownP25":  -7.42
+                                              "maxDownMedian":  -5.19,
+                                              "maxDownP25":  -7.31
                                           },
                                           {
                                               "days":  10,
                                               "maxUpMedian":  5.54,
-                                              "maxDownMedian":  -7.34,
-                                              "maxDownP25":  -11.01
+                                              "maxDownMedian":  -7.14,
+                                              "maxDownP25":  -9.79
                                           },
                                           {
                                               "days":  20,
-                                              "maxUpMedian":  7.32,
-                                              "maxDownMedian":  -9.16,
-                                              "maxDownP25":  -13.95
+                                              "maxUpMedian":  7.85,
+                                              "maxDownMedian":  -9.03,
+                                              "maxDownP25":  -13.26
                                           }
                                       ],
                        "features":  [
@@ -461,7 +461,7 @@
                                             "label":  "Afstand til 50 SMA",
                                             "unit":  "%",
                                             "current":  1.36,
-                                            "matchMedian":  2.35,
+                                            "matchMedian":  2.3,
                                             "percentile":  53,
                                             "weight":  1
                                         },
@@ -470,7 +470,7 @@
                                             "label":  "Afstand til 200 SMA",
                                             "unit":  "%",
                                             "current":  2.97,
-                                            "matchMedian":  5.58,
+                                            "matchMedian":  5.24,
                                             "percentile":  56,
                                             "weight":  1
                                         },
@@ -488,8 +488,8 @@
                                             "label":  "Volumen / 20d gns.",
                                             "unit":  "x",
                                             "current":  0.77,
-                                            "matchMedian":  0.83,
-                                            "percentile":  19,
+                                            "matchMedian":  0.84,
+                                            "percentile":  20,
                                             "weight":  1
                                         },
                                         {
@@ -506,7 +506,7 @@
                                             "label":  "Afstand til 52u high",
                                             "unit":  "%",
                                             "current":  -14.91,
-                                            "matchMedian":  -18.48,
+                                            "matchMedian":  -18.79,
                                             "percentile":  83,
                                             "weight":  1
                                         },
@@ -515,7 +515,7 @@
                                             "label":  "50 SMA hældning 10 dage",
                                             "unit":  "%",
                                             "current":  0.91,
-                                            "matchMedian":  0.77,
+                                            "matchMedian":  0.53,
                                             "percentile":  56,
                                             "weight":  1
                                         }
@@ -525,14 +525,14 @@
                                      {
                                          "t":  -10,
                                          "p25":  94.22,
-                                         "p50":  97.78,
-                                         "p75":  101.48
+                                         "p50":  97.72,
+                                         "p75":  101.14
                                      },
                                      {
                                          "t":  -9,
                                          "p25":  94.62,
-                                         "p50":  98.64,
-                                         "p75":  102.16
+                                         "p50":  98.38,
+                                         "p75":  101.68
                                      },
                                      {
                                          "t":  -8,
@@ -543,43 +543,43 @@
                                      {
                                          "t":  -7,
                                          "p25":  94.86,
-                                         "p50":  99.72,
-                                         "p75":  102.68
+                                         "p50":  99.03,
+                                         "p75":  102.46
                                      },
                                      {
                                          "t":  -6,
                                          "p25":  95.09,
-                                         "p50":  98.38,
+                                         "p50":  98.32,
                                          "p75":  101.72
                                      },
                                      {
                                          "t":  -5,
-                                         "p25":  96.23,
-                                         "p50":  98.51,
+                                         "p25":  96.74,
+                                         "p50":  98.9,
                                          "p75":  102.56
                                      },
                                      {
                                          "t":  -4,
-                                         "p25":  97.5,
+                                         "p25":  98.04,
                                          "p50":  99.57,
                                          "p75":  101.96
                                      },
                                      {
                                          "t":  -3,
-                                         "p25":  98.98,
-                                         "p50":  100.6,
-                                         "p75":  102.34
+                                         "p25":  98.77,
+                                         "p50":  100.66,
+                                         "p75":  102.73
                                      },
                                      {
                                          "t":  -2,
-                                         "p25":  98.09,
-                                         "p50":  100.38,
+                                         "p25":  98.36,
+                                         "p50":  100.54,
                                          "p75":  102.05
                                      },
                                      {
                                          "t":  -1,
-                                         "p25":  98.9,
-                                         "p50":  100.27,
+                                         "p25":  99,
+                                         "p50":  100.16,
                                          "p75":  101.63
                                      },
                                      {
@@ -592,121 +592,121 @@
                                          "t":  1,
                                          "p25":  97.94,
                                          "p50":  99.84,
-                                         "p75":  101.61
+                                         "p75":  101.93
                                      },
                                      {
                                          "t":  2,
                                          "p25":  97.48,
-                                         "p50":  99.28,
+                                         "p50":  99.3,
                                          "p75":  102.12
                                      },
                                      {
                                          "t":  3,
                                          "p25":  96.57,
-                                         "p50":  99.74,
-                                         "p75":  103.28
+                                         "p50":  99.92,
+                                         "p75":  103.3
                                      },
                                      {
                                          "t":  4,
                                          "p25":  95.82,
-                                         "p50":  98.54,
+                                         "p50":  98.78,
                                          "p75":  104.21
                                      },
                                      {
                                          "t":  5,
-                                         "p25":  95.28,
-                                         "p50":  97.36,
+                                         "p25":  95.51,
+                                         "p50":  97.6,
                                          "p75":  102.76
                                      },
                                      {
                                          "t":  6,
-                                         "p25":  94.42,
-                                         "p50":  98.11,
+                                         "p25":  94.58,
+                                         "p50":  98.72,
                                          "p75":  104.57
                                      },
                                      {
                                          "t":  7,
-                                         "p25":  94.07,
-                                         "p50":  98.78,
+                                         "p25":  94.44,
+                                         "p50":  99.7,
                                          "p75":  103.24
                                      },
                                      {
                                          "t":  8,
-                                         "p25":  94.34,
-                                         "p50":  98.41,
+                                         "p25":  94.69,
+                                         "p50":  99.06,
                                          "p75":  104.43
                                      },
                                      {
                                          "t":  9,
-                                         "p25":  94.42,
-                                         "p50":  98.14,
+                                         "p25":  95.08,
+                                         "p50":  98.51,
                                          "p75":  104.29
                                      },
                                      {
                                          "t":  10,
-                                         "p25":  95.25,
-                                         "p50":  98.7,
+                                         "p25":  95.76,
+                                         "p50":  99.38,
                                          "p75":  105.19
                                      },
                                      {
                                          "t":  11,
-                                         "p25":  92.94,
-                                         "p50":  97.3,
-                                         "p75":  104.49
+                                         "p25":  93.52,
+                                         "p50":  97.5,
+                                         "p75":  105.75
                                      },
                                      {
                                          "t":  12,
-                                         "p25":  93.94,
-                                         "p50":  98.12,
-                                         "p75":  105.08
+                                         "p25":  94.39,
+                                         "p50":  98.32,
+                                         "p75":  105.24
                                      },
                                      {
                                          "t":  13,
-                                         "p25":  94.61,
-                                         "p50":  97.59,
+                                         "p25":  94.74,
+                                         "p50":  98.8,
                                          "p75":  106.46
                                      },
                                      {
                                          "t":  14,
-                                         "p25":  91.82,
-                                         "p50":  98.68,
+                                         "p25":  94.26,
+                                         "p50":  99.66,
                                          "p75":  106.95
                                      },
                                      {
                                          "t":  15,
-                                         "p25":  91.76,
-                                         "p50":  100.58,
+                                         "p25":  93.34,
+                                         "p50":  100.71,
                                          "p75":  106.91
                                      },
                                      {
                                          "t":  16,
-                                         "p25":  90.03,
-                                         "p50":  99.31,
+                                         "p25":  90.91,
+                                         "p50":  99.68,
                                          "p75":  105.99
                                      },
                                      {
                                          "t":  17,
-                                         "p25":  89.69,
-                                         "p50":  99.1,
+                                         "p25":  91.37,
+                                         "p50":  99.18,
                                          "p75":  105.1
                                      },
                                      {
                                          "t":  18,
-                                         "p25":  90.38,
-                                         "p50":  97.42,
-                                         "p75":  105.58
-                                     },
-                                     {
-                                         "t":  19,
-                                         "p25":  90.71,
-                                         "p50":  97.2,
+                                         "p25":  91.28,
+                                         "p50":  97.74,
                                          "p75":  105.56
                                      },
                                      {
+                                         "t":  19,
+                                         "p25":  91.84,
+                                         "p50":  97.74,
+                                         "p75":  104.85
+                                     },
+                                     {
                                          "t":  20,
-                                         "p25":  88.71,
-                                         "p50":  96.5,
-                                         "p75":  104.79
+                                         "p25":  90.96,
+                                         "p50":  97.11,
+                                         "p75":  104.9
                                      }
                                  ],
                        "currentPath":  [
@@ -726,7 +726,7 @@
                                        {
                                            "date":  "2022-04-08",
                                            "close":  341.83,
-                                           "distance":  0.389,
+                                           "distance":  0.392,
                                            "returns":  {
                                                            "d2":  -3.76,
                                                            "d3":  -0.3,
@@ -780,65 +780,9 @@
                                                     ]
                                        },
                                        {
-                                           "date":  "2022-04-19",
-                                           "close":  342.72,
-                                           "distance":  0.554,
-                                           "returns":  {
-                                                           "d2":  -1.88,
-                                                           "d3":  -2.25,
-                                                           "d5":  -14.76,
-                                                           "d10":  -11.56,
-                                                           "d15":  -22.19,
-                                                           "d20":  -25.92
-                                                       },
-                                           "maxUp":  {
-                                                         "d5":  6.23,
-                                                         "d10":  6.23,
-                                                         "d20":  6.23
-                                                     },
-                                           "maxDown":  {
-                                                           "d5":  -14.9,
-                                                           "d10":  -20.08,
-                                                           "d20":  -33.86
-                                                       },
-                                           "path":  [
-                                                        111.41,
-                                                        106.14,
-                                                        101.71,
-                                                        102.83,
-                                                        99.74,
-                                                        94.92,
-                                                        95.99,
-                                                        99.44,
-                                                        95.8,
-                                                        97.68,
-                                                        100,
-                                                        95.04,
-                                                        98.12,
-                                                        97.75,
-                                                        97.07,
-                                                        85.24,
-                                                        85.74,
-                                                        85.35,
-                                                        84.69,
-                                                        87.82,
-                                                        88.44,
-                                                        92.65,
-                                                        84.94,
-                                                        84.19,
-                                                        76.56,
-                                                        77.81,
-                                                        71.39,
-                                                        70.81,
-                                                        74.85,
-                                                        70.45,
-                                                        74.08
-                                                    ]
-                                       },
-                                       {
                                            "date":  "2022-09-12",
                                            "close":  304.42,
-                                           "distance":  0.551,
+                                           "distance":  0.549,
                                            "returns":  {
                                                            "d2":  -0.59,
                                                            "d3":  -0.22,
@@ -894,7 +838,7 @@
                                        {
                                            "date":  "2023-09-08",
                                            "close":  248.5,
-                                           "distance":  0.53,
+                                           "distance":  0.522,
                                            "returns":  {
                                                            "d2":  7.64,
                                                            "d3":  9.18,
@@ -950,7 +894,7 @@
                                        {
                                            "date":  "2023-09-18",
                                            "close":  265.28,
-                                           "distance":  0.492,
+                                           "distance":  0.49,
                                            "returns":  {
                                                            "d2":  -1.01,
                                                            "d3":  -3.61,
@@ -1006,7 +950,7 @@
                                        {
                                            "date":  "2023-10-09",
                                            "close":  259.67,
-                                           "distance":  0.46,
+                                           "distance":  0.458,
                                            "returns":  {
                                                            "d2":  1.28,
                                                            "d3":  -0.31,
@@ -1118,7 +1062,7 @@
                                        {
                                            "date":  "2023-11-08",
                                            "close":  222.11,
-                                           "distance":  0.502,
+                                           "distance":  0.497,
                                            "returns":  {
                                                            "d2":  -3.36,
                                                            "d3":  0.72,
@@ -1174,7 +1118,7 @@
                                        {
                                            "date":  "2023-11-27",
                                            "close":  236.08,
-                                           "distance":  0.385,
+                                           "distance":  0.379,
                                            "returns":  {
                                                            "d2":  3.41,
                                                            "d3":  1.69,
@@ -1230,7 +1174,7 @@
                                        {
                                            "date":  "2023-12-04",
                                            "close":  235.58,
-                                           "distance":  0.312,
+                                           "distance":  0.309,
                                            "returns":  {
                                                            "d2":  1.61,
                                                            "d3":  3,
@@ -1286,7 +1230,7 @@
                                        {
                                            "date":  "2023-12-11",
                                            "close":  239.74,
-                                           "distance":  0.376,
+                                           "distance":  0.375,
                                            "returns":  {
                                                            "d2":  -0.19,
                                                            "d3":  4.72,
@@ -1342,7 +1286,7 @@
                                        {
                                            "date":  "2023-12-20",
                                            "close":  247.14,
-                                           "distance":  0.54,
+                                           "distance":  0.531,
                                            "returns":  {
                                                            "d2":  2.18,
                                                            "d3":  3.83,
@@ -1398,7 +1342,7 @@
                                        {
                                            "date":  "2023-12-29",
                                            "close":  248.48,
-                                           "distance":  0.46,
+                                           "distance":  0.456,
                                            "returns":  {
                                                            "d2":  -4.04,
                                                            "d3":  -4.25,
@@ -1454,7 +1398,7 @@
                                        {
                                            "date":  "2024-08-21",
                                            "close":  223.27,
-                                           "distance":  0.489,
+                                           "distance":  0.487,
                                            "returns":  {
                                                            "d2":  -1.32,
                                                            "d3":  -4.51,
@@ -1510,7 +1454,7 @@
                                        {
                                            "date":  "2024-08-30",
                                            "close":  214.11,
-                                           "distance":  0.494,
+                                           "distance":  0.491,
                                            "returns":  {
                                                            "d2":  2.48,
                                                            "d3":  7.5,
@@ -1566,7 +1510,7 @@
                                        {
                                            "date":  "2024-09-17",
                                            "close":  227.87,
-                                           "distance":  0.3,
+                                           "distance":  0.293,
                                            "returns":  {
                                                            "d2":  7.04,
                                                            "d3":  4.56,
@@ -1622,7 +1566,7 @@
                                        {
                                            "date":  "2024-10-07",
                                            "close":  240.83,
-                                           "distance":  0.435,
+                                           "distance":  0.431,
                                            "returns":  {
                                                            "d2":  0.09,
                                                            "d3":  -0.86,
@@ -1678,7 +1622,7 @@
                                        {
                                            "date":  "2024-11-04",
                                            "close":  242.84,
-                                           "distance":  0.338,
+                                           "distance":  0.334,
                                            "returns":  {
                                                            "d2":  18.81,
                                                            "d3":  22.27,
@@ -1734,7 +1678,7 @@
                                        {
                                            "date":  "2025-07-17",
                                            "close":  319.41,
-                                           "distance":  0.545,
+                                           "distance":  0.547,
                                            "returns":  {
                                                            "d2":  2.84,
                                                            "d3":  3.98,
@@ -1790,7 +1734,7 @@
                                        {
                                            "date":  "2025-07-29",
                                            "close":  321.2,
-                                           "distance":  0.533,
+                                           "distance":  0.529,
                                            "returns":  {
                                                            "d2":  -4.03,
                                                            "d3":  -5.78,
@@ -1846,7 +1790,7 @@
                                        {
                                            "date":  "2025-12-02",
                                            "close":  429.24,
-                                           "distance":  0.356,
+                                           "distance":  0.353,
                                            "returns":  {
                                                            "d2":  5.89,
                                                            "d3":  6,
@@ -1958,7 +1902,7 @@
                                        {
                                            "date":  "2025-12-29",
                                            "close":  459.64,
-                                           "distance":  0.535,
+                                           "distance":  0.531,
                                            "returns":  {
                                                            "d2":  -2.16,
                                                            "d3":  -4.69,
@@ -2070,7 +2014,7 @@
                                        {
                                            "date":  "2026-02-13",
                                            "close":  417.44,
-                                           "distance":  0.375,
+                                           "distance":  0.373,
                                            "returns":  {
                                                            "d2":  -1.47,
                                                            "d3":  -1.37,
@@ -2126,7 +2070,7 @@
                                        {
                                            "date":  "2026-02-25",
                                            "close":  417.4,
-                                           "distance":  0.503,
+                                           "distance":  0.498,
                                            "returns":  {
                                                            "d2":  -3.57,
                                                            "d3":  -3.37,
@@ -2182,7 +2126,7 @@
                                        {
                                            "date":  "2026-03-05",
                                            "close":  405.55,
-                                           "distance":  0.549,
+                                           "distance":  0.545,
                                            "returns":  {
                                                            "d2":  -1.69,
                                                            "d3":  -1.56,
@@ -2236,65 +2180,65 @@
                                                     ]
                                        },
                                        {
-                                           "date":  "2026-04-21",
-                                           "close":  386.42,
-                                           "distance":  0.495,
+                                           "date":  "2026-04-22",
+                                           "close":  387.51,
+                                           "distance":  0.494,
                                            "returns":  {
-                                                           "d2":  -3.29,
-                                                           "d3":  -2.62,
-                                                           "d5":  -2.69,
-                                                           "d10":  0.76,
-                                                           "d15":  12.17,
-                                                           "d20":  4.58
+                                                           "d2":  -2.89,
+                                                           "d3":  -2.28,
+                                                           "d5":  -3.8,
+                                                           "d10":  2.9,
+                                                           "d15":  14.91,
+                                                           "d20":  7.68
                                                        },
                                            "maxUp":  {
-                                                         "d5":  1.71,
-                                                         "d10":  4.06,
-                                                         "d20":  17.33
+                                                         "d5":  -0.39,
+                                                         "d10":  3.77,
+                                                         "d20":  17
                                                      },
                                            "maxDown":  {
-                                                           "d5":  -5.8,
-                                                           "d10":  -5.8,
-                                                           "d20":  -5.8
+                                                           "d5":  -6.06,
+                                                           "d10":  -6.06,
+                                                           "d20":  -6.06
                                                        },
                                            "path":  [
-                                                        89.71,
-                                                        88.83,
-                                                        89.44,
-                                                        90.3,
-                                                        91.2,
-                                                        94.25,
-                                                        101.43,
-                                                        100.64,
-                                                        103.67,
-                                                        101.57,
+                                                        88.58,
+                                                        89.19,
+                                                        90.05,
+                                                        90.94,
+                                                        93.98,
+                                                        101.15,
+                                                        100.36,
+                                                        103.38,
+                                                        101.29,
+                                                        99.72,
                                                         100,
-                                                        100.28,
-                                                        96.71,
-                                                        97.38,
-                                                        97.99,
-                                                        97.31,
-                                                        96.48,
-                                                        98.76,
-                                                        101.14,
-                                                        101.58,
-                                                        100.76,
-                                                        103.19,
-                                                        106.57,
-                                                        110.85,
-                                                        115.16,
-                                                        112.17,
-                                                        115.23,
-                                                        114.72,
-                                                        109.27,
-                                                        106.1,
-                                                        104.58
+                                                        96.44,
+                                                        97.11,
+                                                        97.72,
+                                                        97.03,
+                                                        96.2,
+                                                        98.48,
+                                                        100.85,
+                                                        101.29,
+                                                        100.48,
+                                                        102.9,
+                                                        106.27,
+                                                        110.54,
+                                                        114.84,
+                                                        111.86,
+                                                        114.91,
+                                                        114.4,
+                                                        108.96,
+                                                        105.8,
+                                                        104.28,
+                                                        107.68
                                                     ]
                                        },
                                        {
                                            "date":  "2026-04-30",
                                            "close":  381.63,
-                                           "distance":  0.301,
+                                           "distance":  0.302,
                                            "returns":  {
                                                            "d2":  2.85,
                                                            "d3":  2.03,
@@ -2406,7 +2350,7 @@
                                        {
                                            "date":  "2026-06-01",
                                            "close":  415.88,
-                                           "distance":  0.316,
+                                           "distance":  0.311,
                                            "returns":  {
                                                            "d2":  1.88,
                                                            "d3":  0.62,
@@ -2462,7 +2406,7 @@
                                        {
                                            "date":  "2026-06-16",
                                            "close":  404.66,
-                                           "distance":  0.533,
+                                           "distance":  0.531,
                                            "returns":  {
                                                            "d2":  -1.03,
                                                            "d3":  0.1,
@@ -2518,7 +2462,7 @@
                                        {
                                            "date":  "2026-07-01",
                                            "close":  425.3,
-                                           "distance":  0.408,
+                                           "distance":  0.405,
                                            "returns":  {
                                                            "d2":  -1.3,
                                                            "d3":  -5.27,
@@ -2574,7 +2518,7 @@
                                        {
                                            "date":  "2026-07-10",
                                            "close":  407.76,
-                                           "distance":  0.525,
+                                           "distance":  0.527,
                                            "returns":  {
                                                            "d2":  -2.84,
                                                            "d3":  -3.26,
@@ -2628,9 +2572,65 @@
                                                     ]
                                        },
                                        {
+                                           "date":  "2026-09-02",
+                                           "close":  357.01,
+                                           "distance":  0.555,
+                                           "returns":  {
+                                                           "d2":  -0.82,
+                                                           "d3":  3.12,
+                                                           "d5":  1.83,
+                                                           "d10":  2.57,
+                                                           "d15":  5.86,
+                                                           "d20":  -0.81
+                                                       },
+                                           "maxUp":  {
+                                                         "d5":  7.57,
+                                                         "d10":  7.57,
+                                                         "d20":  8.35
+                                                     },
+                                           "maxDown":  {
+                                                           "d5":  -1.59,
+                                                           "d10":  -1.59,
+                                                           "d20":  -3.12
+                                                       },
+                                           "path":  [
+                                                        98.35,
+                                                        96.67,
+                                                        101.64,
+                                                        97.74,
+                                                        98.11,
+                                                        96.87,
+                                                        99.38,
+                                                        97.69,
+                                                        103.06,
+                                                        99.74,
+                                                        100,
+                                                        105.42,
+                                                        99.18,
+                                                        103.12,
+                                                        103.03,
+                                                        101.83,
+                                                        102.36,
+                                                        100.55,
+                                                        99.88,
+                                                        100.3,
+                                                        102.57,
+                                                        102.03,
+                                                        105.12,
+                                                        106.13,
+                                                        106.47,
+                                                        105.86,
+                                                        104.23,
+                                                        100.12,
+                                                        98.83,
+                                                        99.38,
+                                                        99.19
+                                                    ]
+                                       },
+                                       {
                                            "date":  "2026-09-11",
                                            "close":  365.44,
-                                           "distance":  0.377,
+                                           "distance":  0.378,
                                            "returns":  {
                                                            "d2":  -2.42,
                                                            "d3":  -2.01,
@@ -2686,7 +2686,7 @@
                                        {
                                            "date":  "2026-09-21",
                                            "close":  375.3,
-                                           "distance":  0.544,
+                                           "distance":  0.539,
                                            "returns":  {
                                                            "d2":  1.28,
                                                            "d3":  0.7,
@@ -2742,7 +2742,7 @@
                                        {
                                            "date":  "2026-10-08",
                                            "close":  375,
-                                           "distance":  0.499,
+                                           "distance":  0.498,
                                            "returns":  {
                                                            "d2":  0.81,
                                                            "d3":  0.06,
@@ -2798,7 +2798,7 @@
                                        {
                                            "date":  "2026-10-23",
                                            "close":  372.22,
-                                           "distance":  0.518,
+                                           "distance":  0.512,
                                            "returns":  {
                                                            "d2":  9.47,
                                                            "d3":  8.6,
@@ -2854,7 +2854,7 @@
                                        {
                                            "date":  "2026-11-03",
                                            "close":  398.5,
-                                           "distance":  0.435,
+                                           "distance":  0.437,
                                            "returns":  {
                                                            "d2":  -13.75,
                                                            "d3":  -10.11,
@@ -2910,7 +2910,7 @@
                                        {
                                            "date":  "2026-11-12",
                                            "close":  397.45,
-                                           "distance":  0.435,
+                                           "distance":  0.437,
                                            "returns":  {
                                                            "d2":  -4.46,
                                                            "d3":  -4.36,
@@ -3004,62 +3004,23 @@
              },
     "events":  {
                    "status":  "ok",
-                   "today":  "2026-12-31",
+                   "today":  "2027-01-01",
                    "risk":  {
-                                "level":  "high",
-                                "label":  "Høj",
-                                "status":  "red",
+                                "level":  "low",
+                                "label":  "Lav",
+                                "status":  "green",
                                 "reasons":  [
-                                                "Tesla Q4 2026 production og deliveries om 2 handelsdage (2027-01-05, estimat)"
+                                                "Ingen Tesla-events inden for 15 handelsdage og ingen FOMC/CPI inden for 5 handelsdage"
                                             ],
                                 "rule":  "Høj: Tesla earnings/deliveries inden for 5 handelsdage, eller FOMC/CPI i dag eller i morgen. Moderat: Tesla earnings/deliveries inden for 15 handelsdage, eller FOMC/CPI inden for 5 handelsdage. Ellers lav. Handelsdage = hverdage minus helligdage i Events.json."
                             },
                    "nextTesla":  {
-                                     "date":  "2027-01-05",
-                                     "time":  null,
-                                     "type":  "deliveries",
-                                     "typeLabel":  "Deliveries",
-                                     "group":  "tesla",
-                                     "title":  "Tesla Q4 2026 production og deliveries",
-                                     "confirmed":  false,
-                                     "estimated":  true,
-                                     "source":  "Automatisk estimat: 2. hverdag i kvartalet.",
-                                     "url":  "https://ir.tesla.com/",
-                                     "tradingDays":  2,
-                                     "insideHorizon":  true
+
                                  },
                    "warnings":  [
                                     "Events.json har ingen FOMC/CPI-datoer mere end 30 dage frem. Tilføj næste års datoer."
                                 ],
                    "items":  [
-                                 {
-                                     "date":  "2027-01-05",
-                                     "time":  null,
-                                     "type":  "deliveries",
-                                     "typeLabel":  "Deliveries",
-                                     "group":  "tesla",
-                                     "title":  "Tesla Q4 2026 production og deliveries",
-                                     "confirmed":  false,
-                                     "estimated":  true,
-                                     "source":  "Automatisk estimat: 2. hverdag i kvartalet.",
-                                     "url":  "https://ir.tesla.com/",
-                                     "tradingDays":  2,
-                                     "insideHorizon":  true
-                                 },
-                                 {
-                                     "date":  "2027-01-27",
-                                     "time":  "Efter lukketid",
-                                     "type":  "earnings",
-                                     "typeLabel":  "Earnings",
-                                     "group":  "tesla",
-                                     "title":  "Tesla Q4 2026 earnings",
-                                     "confirmed":  false,
-                                     "estimated":  true,
-                                     "source":  "Automatisk estimat: 4. onsdag i første måned af kvartalet.",
-                                     "url":  "https://ir.tesla.com/",
-                                     "tradingDays":  18,
-                                     "insideHorizon":  true
-                                 },
                                  {
                                      "date":  "2027-01-27",
                                      "time":  "14:00",
@@ -3099,9 +3060,8 @@
                       "need":  [
                                    "Der skal være et vending-setup: kursen mindst 12% under 20-dages high (nu -9,4%), RSI under 40 inden for 5 dage (laveste nu 50,8) og en lukkekurs over gårsdagens high.",
                                    "Risk/reward skal op på mindst 1,5. Det sker hvis kursen falder mod bunden af entry-zonen, eller hvis Target 1 kommer til at ligge højere.",
-                                   "Flere historiske matches skal nå Target 1 før stop (nu 35,0%, krav 50%). Stoppet ligger kun 1,0 ATR under entry, så det bliver let ramt af almindelige udsving.",
-                                   "Lignende setups skal have klaret sig mindst lige så godt som en tilfældig dag over 10 dage.",
-                                   "Event risk skal ned fra Høj. Tesla Q4 2026 production og deliveries om 2 handelsdage (2027-01-05, estimat)."
+                                   "Flere historiske matches skal nå Target 1 før stop (nu 37,5%, krav 50%). Stoppet ligger kun 1,0 ATR under entry, så det bliver let ramt af almindelige udsving.",
+                                   "Lignende setups skal have klaret sig mindst lige så godt som en tilfældig dag over 10 dage."
                                ],
                       "note":  "Teksten dannes automatisk af faste regler ud fra dagens tal og opdateres ved hver kørsel."
                   },
@@ -3277,48 +3237,47 @@
                                            "target2":  420.34,
                                            "rr1":  1.17,
                                            "horizon":  "2-3",
-                                           "histT1Pct":  35,
+                                           "histT1Pct":  37.5,
                                            "expected":  {
                                                             "d10":  {
-                                                                        "matches":  45,
+                                                                        "matches":  47.5,
                                                                         "baseline":  49.8,
-                                                                        "median":  -1.3
+                                                                        "median":  -0.62
                                                                     },
                                                             "d15":  {
-                                                                        "matches":  52.5,
+                                                                        "matches":  55,
                                                                         "baseline":  49.5,
-                                                                        "median":  0.58
+                                                                        "median":  0.71
                                                                     },
                                                             "d3":  {
-                                                                       "matches":  47.5,
+                                                                       "matches":  50,
                                                                        "baseline":  48.9,
-                                                                       "median":  -0.26
+                                                                       "median":  -0.08
                                                                    },
                                                             "d20":  {
                                                                         "matches":  40,
                                                                         "baseline":  48.7,
-                                                                        "median":  -3.5
+                                                                        "median":  -2.89
                                                                     },
                                                             "d2":  {
                                                                        "matches":  45,
                                                                        "baseline":  48.4,
-                                                                       "median":  -0.73
+                                                                       "median":  -0.71
                                                                    },
                                                             "d5":  {
-                                                                       "matches":  35,
+                                                                       "matches":  37.5,
                                                                        "baseline":  48.1,
-                                                                       "median":  -2.65
+                                                                       "median":  -2.41
                                                                    }
                                                         },
-                                           "eventRisk":  "Høj",
+                                           "eventRisk":  "Lav",
                                            "setupType":  "trend",
                                            "pullback":  false,
                                            "failed":  [
                                                           "vend",
                                                           "rr",
                                                           "hist",
-                                                          "edge",
-                                                          "event"
+                                                          "edge"
                                                       ],
                                            "outcome":  {
                                                            "returns":  {
